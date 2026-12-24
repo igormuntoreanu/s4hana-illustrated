@@ -17,6 +17,6 @@ export const useProgress = create<ProgressState>()(
         ),
       reset: () => set({ read: [] }),
     }),
-    { name: "s4-illustrated-progress" },
+    { name: "s4-atlas-progress" },
   ),
 );
