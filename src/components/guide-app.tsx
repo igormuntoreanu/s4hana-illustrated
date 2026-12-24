@@ -1,5 +1,5 @@
-import { CityMap } from "@/components/city-map";
+import { AtlasApp } from "@/components/atlas/atlas-app";
 
 export function GuideApp() {
-  return <CityMap />;
+  return <AtlasApp />;
 }

@@ -14,9 +14,9 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "An illustrated walking guide to SAP S/4HANA on-premise 2025 FPS01. Tap a department, stamp each station, and follow the bridges between them.",
+          "A field guide to SAP S/4HANA 2025 FPS02. Study each module, the documents it writes, and the journal those documents become.",
       },
-      { name: "theme-color", content: "#f4efe4" },
+      { name: "theme-color", content: "#f3efe6" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
@@ -27,7 +27,7 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,650;9..144,700&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,650&family=Outfit:wght@400;500;600&display=swap",
       },
     ],
   }),
